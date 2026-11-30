@@ -1228,6 +1228,10 @@
       "1.32.4": {
         "url": "https://vscodevim.gallery.vsassets.io/_apis/public/gallery/publisher/vscodevim/extension/vim/1.32.4/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:fa1c896629d6b1ae94facd1f76bc76c148bab4e57714d29ff0ed6a30c6447644"
+      },
+      "1.33.0": {
+        "url": "https://vscodevim.gallery.vsassets.io/_apis/public/gallery/publisher/vscodevim/extension/vim/1.33.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:860467400ea0a866ea454750ba95ac77d301e7604141efb837f7bef641dcec68"
       }
     }
   },
@@ -2026,6 +2030,10 @@
       "0.484.0": {
         "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.484.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:313b48f705fc2bff0b44c6b5555bac376f9cb4fe30f96bcac0da629612fa3a5e"
+      },
+      "0.485.0": {
+        "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.485.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:63d7f285575646d936fec8c85245fea168c8c0259c4d733d9a5258c1b2c5dadc"
       }
     }
   },
