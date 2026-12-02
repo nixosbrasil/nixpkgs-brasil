@@ -1232,6 +1232,10 @@
       "1.33.0": {
         "url": "https://vscodevim.gallery.vsassets.io/_apis/public/gallery/publisher/vscodevim/extension/vim/1.33.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:860467400ea0a866ea454750ba95ac77d301e7604141efb837f7bef641dcec68"
+      },
+      "1.33.1": {
+        "url": "https://vscodevim.gallery.vsassets.io/_apis/public/gallery/publisher/vscodevim/extension/vim/1.33.1/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:3fcba1b50e7e98cb01969a88542c377b08fe932d0814ae1beb649b56714cd48f"
       }
     }
   },
