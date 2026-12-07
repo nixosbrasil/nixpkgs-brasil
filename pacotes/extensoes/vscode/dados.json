@@ -2046,6 +2046,10 @@
       "0.487.0": {
         "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.487.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:5929ff45c2561da2fa40e6ea2832dc701cf5c62c0d12e9122e328e507c241af5"
+      },
+      "0.488.0": {
+        "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.488.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:67b4121df242014d04e871e07a6f3daa33a10c950b17fe53054bffbb14b0f7e3"
       }
     }
   },
@@ -2574,6 +2578,10 @@
       "0.50.0": {
         "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.50.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:44275100c31fb36b29464c4d626396f177ff6f3a72fb11ffdd9a3c2b0f7b4625"
+      },
+      "0.51.0": {
+        "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.51.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:4412562b3f66206c56b73f1e0b2df14ddd502077ec0c04e0fcb718379ae8e0d2"
       }
     }
   }
