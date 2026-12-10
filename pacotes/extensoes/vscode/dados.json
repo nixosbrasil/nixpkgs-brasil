@@ -2050,6 +2050,10 @@
       "0.488.0": {
         "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.488.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:67b4121df242014d04e871e07a6f3daa33a10c950b17fe53054bffbb14b0f7e3"
+      },
+      "0.490.0": {
+        "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.490.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:019f5a13764d03214327b35bcb2637700a1382deb041ac49bde54bcc0d775b1d"
       }
     }
   },

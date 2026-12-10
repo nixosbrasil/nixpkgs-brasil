@@ -20,9 +20,9 @@
   "bitwarden-password-manager": {
     "nome": "Bitwarden Password Manager",
     "description": "Securely store, share, and autofill passwords and passkeys anywhere.",
-    "version": "2026.11.0",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5278513/bitwarden_password_manager-2026.11.0.xpi",
-    "download_hash": "sha256:607d6433d9de151a4c51135ad9e70882460d0e0493a9b585f15a9848d5f10b97",
+    "version": "2026.11.1",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5382183/bitwarden_password_manager-2026.11.1.xpi",
+    "download_hash": "sha256:ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/",
     "name": "bitwarden-password-manager"
   },
@@ -38,9 +38,9 @@
   "tampermonkey": {
     "nome": "Tampermonkey",
     "description": "Tampermonkey is the world's most popular userscript manager.",
-    "version": "5.5.0",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/4797143/tampermonkey-5.5.0.xpi",
-    "download_hash": "sha256:190031c78dbc5696114835601f2c8e6b855ad1e134df5df278f8fc158c065908",
+    "version": "5.5.1",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5362658/tampermonkey-5.5.1.xpi",
+    "download_hash": "sha256:c0be9dbd0c5f46efdd39581bd0773a6c2f875a65ae806167fc2ed0107c89583f",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/",
     "name": "tampermonkey"
   },
