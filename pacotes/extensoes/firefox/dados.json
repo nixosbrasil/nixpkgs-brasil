@@ -101,9 +101,9 @@
   "control-panel-for-twitter": {
     "nome": "Control Panel for Twitter",
     "description": "Gives you more control over Twitter and adds missing features and UI improvements",
-    "version": "4.99.8",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5374060/control_panel_for_twitter-4.99.8.xpi",
-    "download_hash": "sha256:91abb31d2d42ecc37f59d56a98d2434041e7c2843dfb3e9b0c4226a99d09e8f5",
+    "version": "4.99.9",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5413028/control_panel_for_twitter-4.99.9.xpi",
+    "download_hash": "sha256:ea8771a5cc7f7940cb1f8bbdbf4b7079de7895ffbd842c013dbd9932583df93d",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/control-panel-for-twitter/",
     "name": "control-panel-for-twitter"
   }
