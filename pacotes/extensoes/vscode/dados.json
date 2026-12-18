@@ -2066,6 +2066,10 @@
       "0.492.0": {
         "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.492.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:45f575e450b70878292ed76ad6ccbd5cd2b40bf7f167e318035c88544c7ef6ae"
+      },
+      "0.493.0": {
+        "url": "https://ms-vscode-remote.gallery.vsassets.io/_apis/public/gallery/publisher/ms-vscode-remote/extension/remote-containers/0.493.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:6594ed034cb04c0ba0a946c69286a2399203fe0f9a4be2a6d7a64e0295d98c79"
       }
     }
   },
@@ -2275,6 +2279,10 @@
       "0.59.0": {
         "url": "https://golang.gallery.vsassets.io/_apis/public/gallery/publisher/golang/extension/Go/0.59.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:ce089d0a0c106f77f4694b21caea76cd917a48de72e3f833ce550a884666f53a"
+      },
+      "0.61.0": {
+        "url": "https://golang.gallery.vsassets.io/_apis/public/gallery/publisher/golang/extension/Go/0.61.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:a56fa67e6bf135e0b7022829e5caffee605fa9dbb79656b392d947fbdc38f0f9"
       }
     }
   },
@@ -2598,6 +2606,10 @@
       "0.51.0": {
         "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.51.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:4412562b3f66206c56b73f1e0b2df14ddd502077ec0c04e0fcb718379ae8e0d2"
+      },
+      "0.52.0": {
+        "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.52.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:57e553ce41d9c338c9dc7939cb5e59c31e4c0e023a7d2a8d4a29e756285a6c61"
       }
     }
   }

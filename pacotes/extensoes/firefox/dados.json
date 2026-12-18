@@ -20,9 +20,9 @@
   "bitwarden-password-manager": {
     "nome": "Bitwarden Password Manager",
     "description": "Securely store, share, and autofill passwords and passkeys anywhere.",
-    "version": "2026.11.1",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5382183/bitwarden_password_manager-2026.11.1.xpi",
-    "download_hash": "sha256:ef8bf79f0deb003ff4b1a888327e4dc5122d4e6f8cc14e4920e8246266c815ee",
+    "version": "2026.11.2",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5423211/bitwarden_password_manager-2026.11.2.xpi",
+    "download_hash": "sha256:c14295d6e4f72220ad9123eb4ea79e081292c8573b7cb35aaa08febdbb843448",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/",
     "name": "bitwarden-password-manager"
   },
@@ -92,9 +92,9 @@
   "video-downloadhelper": {
     "nome": "Video Download Helper",
     "description": "Download videos from the web. Easy, smart, no tracking.",
-    "version": "10.7.9.2",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5303327/video_downloadhelper-10.7.9.2.xpi",
-    "download_hash": "sha256:e6ef7a98b4cda8c351678f7f983e74c9f266e8988ff64182ef95e5a6de7998a9",
+    "version": "10.7.27.2",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5425583/video_downloadhelper-10.7.27.2.xpi",
+    "download_hash": "sha256:7eb4d628b7be3c78a2e74495389af88b26fd57133726ea9d3b8abff5451182f8",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/video-downloadhelper/",
     "name": "video-downloadhelper"
   },
