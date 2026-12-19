@@ -946,6 +946,10 @@
       "1.148.2026121217": {
         "url": "https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-pt-BR/1.148.2026121217/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:12980e126ba5f8a9676bdb08f2297616ff10eda0b32cfd8978a5c4d841449e26"
+      },
+      "1.148.2026121910": {
+        "url": "https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-pt-BR/1.148.2026121910/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:c828b5f8a2585bb25a0dbbbeada8e7fc602e84f71bcecc100c1c3dce893f3107"
       }
     }
   },
