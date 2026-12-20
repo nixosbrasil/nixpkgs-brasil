@@ -2614,6 +2614,10 @@
       "0.52.0": {
         "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.52.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
         "sha256": "sha256:57e553ce41d9c338c9dc7939cb5e59c31e4c0e023a7d2a8d4a29e756285a6c61"
+      },
+      "0.53.0": {
+        "url": "https://foam.gallery.vsassets.io/_apis/public/gallery/publisher/foam/extension/foam-vscode/0.53.0/assetbyname/Microsoft.VisualStudio.Services.VSIXPackage",
+        "sha256": "sha256:e65892a0b20b24f1b07a2926f84292c3d6d1659a04b36e5a14579a0ed9139d97"
       }
     }
   }
