@@ -56,9 +56,9 @@
   "darkreader": {
     "nome": "Dark Reader",
     "description": "Dark mode for every website. Take care of your eyes, use dark theme for night and daily browsing.",
-    "version": "4.9.137",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5370005/darkreader-4.9.137.xpi",
-    "download_hash": "sha256:3706da506ffde8c9f1d4da6bf75b63652d2a2745a597675a598a2e01c397fe3d",
+    "version": "4.9.138",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5448875/darkreader-4.9.138.xpi",
+    "download_hash": "sha256:a0dc9c656e3de2bdc1a99353bf7c0c4108b4d1ad2bee63d82b3af801e8c24394",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/darkreader/",
     "name": "darkreader"
   },
