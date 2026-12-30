@@ -20,9 +20,9 @@
   "bitwarden-password-manager": {
     "nome": "Bitwarden Password Manager",
     "description": "Securely store, share, and autofill passwords and passkeys anywhere.",
-    "version": "2026.11.2",
-    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5423211/bitwarden_password_manager-2026.11.2.xpi",
-    "download_hash": "sha256:c14295d6e4f72220ad9123eb4ea79e081292c8573b7cb35aaa08febdbb843448",
+    "version": "2026.11.3",
+    "download_url": "https://addons.mozilla.org/firefox/downloads/file/5492877/bitwarden_password_manager-2026.11.3.xpi",
+    "download_hash": "sha256:a0dd86d3aaac4ac187ca7a28d79b4afa07768a8a0ef5dc0c2be2dd26cbccada0",
     "homepage": "https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/",
     "name": "bitwarden-password-manager"
   },
